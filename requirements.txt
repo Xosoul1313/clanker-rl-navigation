@@ -1,0 +1,8 @@
+# Python 3.10+ (trained on Windows with Python 3.10)
+stable-baselines3[extra]>=2.3   # PPO; [extra] adds tqdm, rich and tensorboard for the progress bar and logging
+gymnasium>=0.29
+pybullet>=3.2
+torch>=2.0
+numpy>=1.24
+matplotlib>=3.7
+opencv-python>=4.8              # only needed for the end-of-run videos
