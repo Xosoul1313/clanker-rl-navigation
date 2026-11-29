@@ -152,4 +152,4 @@ v9 is a restart after eight earlier iterations: a from-scratch PyTorch PPO with 
 
 ## Acknowledgements
 
-Hardware co-designed and built with a engineering teammate. Developed with help from Claude (Anthropic) as a coding and debugging assistant.
+Hardware co-designed and built with a electrical engineering teammate. Developed with help from Claude (Anthropic) as a coding and debugging assistant.
