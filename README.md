@@ -152,5 +152,5 @@ v9 is a restart after eight earlier iterations: a from-scratch PyTorch PPO with 
 
 ## Acknowledgements
 
-PPO model was built and developed by Ahmad Ammar with help from Claude (Anthropic) as a coding and debugging assistant.
-Hardware co-designed and built with a electrical engineering major Melvino Roxas and Applied Mathematics and Computer Science Major Ahmad Ammar. 
+PPO model was built and developed by Applied Mathematics and Computer Science major Ahmad Ammar with help from Claude (Anthropic) as a coding and debugging assistant.
+Hardware co-designed and built with a electrical engineering major Melvino Roxas and Ahmad Ammar. 
